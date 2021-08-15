@@ -1,5 +1,3 @@
-## HTTP Redirection
-
 URL redirection, also known as URL forwarding, is a technique to give more than one URL address to a page, a form, or a whole Web site/application. HTTP has a special kind of response, called a HTTP redirect, for this operation.
 
 Redirects accomplish numerous goals:
