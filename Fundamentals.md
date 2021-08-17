@@ -17,7 +17,7 @@ There are several types of redirects, sorted into three categories:
 * Temporary redirections
 * Special redirections
 
-![http-redirection](/images/http-redirection.png)
+[[images/http-redirection.png|http-redirection]]
 
 ### Permanent redirections
 
